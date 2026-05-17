@@ -1,0 +1,3 @@
+entity.poop_emoji:poop.name=Poop Emoji
+item.poop_emoji:poop_spawn_egg.name=Poop Emoji Spawn Egg
+action.interact.poop=Poke

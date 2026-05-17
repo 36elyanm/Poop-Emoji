@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "poop_emoji",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "poop_emoji_spawn_egg": {
+      "textures": "textures/items/poop_emoji_spawn_egg"
+    }
+  }
+}

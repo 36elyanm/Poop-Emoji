@@ -1,0 +1,26 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "poop_emoji:poop_spawn_egg",
+      "category": "Nature"
+    },
+    "components": {
+      "minecraft:display_name": {
+        "value": "Poop Emoji Spawn Egg"
+      },
+      "minecraft:icon": {
+        "texture": "poop_emoji_spawn_egg"
+      },
+      "minecraft:entity_placer": {
+        "entity": "poop_emoji:poop",
+        "dispense_on": [
+          "minecraft:grass_block",
+          "minecraft:dirt",
+          "minecraft:sand"
+        ]
+      },
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

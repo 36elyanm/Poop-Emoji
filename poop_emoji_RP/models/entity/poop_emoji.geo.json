@@ -1,0 +1,107 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.poop_emoji",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 2,
+        "visible_bounds_height": 2.5,
+        "visible_bounds_offset": [0, 1, 0]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [0, 0, 0]
+        },
+        {
+          "name": "body",
+          "parent": "root",
+          "pivot": [0, 0, 0],
+          "cubes": [
+            {
+              "comment": "Base wide layer",
+              "origin": [-5, 0, -5],
+              "size": [10, 4, 10],
+              "uv": [0, 0]
+            },
+            {
+              "comment": "Middle layer, slightly narrower",
+              "origin": [-4, 4, -4],
+              "size": [8, 4, 8],
+              "uv": [0, 14]
+            },
+            {
+              "comment": "Upper layer, narrower still",
+              "origin": [-3, 8, -3],
+              "size": [6, 4, 6],
+              "uv": [0, 26]
+            },
+            {
+              "comment": "Swirl top — small center bump",
+              "origin": [-2, 12, -2],
+              "size": [4, 3, 4],
+              "uv": [0, 36]
+            },
+            {
+              "comment": "Tip of swirl",
+              "origin": [-1, 15, -1],
+              "size": [2, 2, 2],
+              "uv": [0, 43]
+            }
+          ]
+        },
+        {
+          "name": "face",
+          "parent": "body",
+          "pivot": [0, 5, -4],
+          "cubes": [
+            {
+              "comment": "Left eye white",
+              "origin": [-3, 5, -5],
+              "size": [2, 2, 1],
+              "uv": [28, 0]
+            },
+            {
+              "comment": "Right eye white",
+              "origin": [1, 5, -5],
+              "size": [2, 2, 1],
+              "uv": [28, 3]
+            },
+            {
+              "comment": "Left pupil",
+              "origin": [-2.5, 5.5, -5.1],
+              "size": [1, 1, 0.5],
+              "uv": [28, 6]
+            },
+            {
+              "comment": "Right pupil",
+              "origin": [1.5, 5.5, -5.1],
+              "size": [1, 1, 0.5],
+              "uv": [28, 8]
+            },
+            {
+              "comment": "Smile left",
+              "origin": [-2.5, 3.2, -5],
+              "size": [1, 0.8, 1],
+              "uv": [28, 10]
+            },
+            {
+              "comment": "Smile middle",
+              "origin": [-1, 2.8, -5],
+              "size": [2, 0.8, 1],
+              "uv": [28, 12]
+            },
+            {
+              "comment": "Smile right",
+              "origin": [1.5, 3.2, -5],
+              "size": [1, 0.8, 1],
+              "uv": [28, 14]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

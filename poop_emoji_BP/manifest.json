@@ -1,0 +1,23 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Poop Emoji Mod - Behavior Pack",
+    "description": "Adds a poop emoji mob that spawns in the world. Compatible with Bedrock 1.21.132 and Education Edition 1.21.132.",
+    "uuid": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+      "version": [1, 0, 0]
+    }
+  ]
+}
